@@ -140,6 +140,18 @@ export default function TitulosAnaliticoContent() {
       <div className="bg-yellow-50 border border-yellow-200 rounded-xl p-4 mt-6">
         <p className="text-gray-800 text-sm">{t.noteApostille}</p>
       </div>
+      <p className="text-sm mt-2">
+        <a
+          className="text-sunflower-700 underline"
+          href="https://www.cancilleria.gob.ar/es/servicios/apostilla-legalizacion-con-validez-internacional-tad"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          {language === 'en'
+            ? 'MFA — Apostille / International Legalization (TAD)'
+            : 'Cancillería — Apostilla / Legalización con validez internacional (TAD)'}
+        </a>
+      </p>
 
       <h2 className="heading-3 mt-10">{t.pricingTitle}</h2>
       <p className="text-gray-700">{t.pricingBody}</p>
