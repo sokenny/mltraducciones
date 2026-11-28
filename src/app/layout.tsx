@@ -17,13 +17,14 @@ const playfair = Playfair_Display({
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://www.ml-traducciones.com'),
-  title: 'María E. Lo Bianco | Sworn Translator EN↔ES | Traductora Pública',
-  description: 'Professional sworn translation services English-Spanish. Certified by CTPCBA. Legal, corporate, academic and personal document translation. | Servicios de traducción pública Inglés-Español. Matriculada CTPCBA.',
+  title: 'Traductora Pública de Inglés en Buenos Aires | CTPCBA | María E. Lo Bianco',
+  description:
+    'Servicios profesionales de traducción pública Inglés-Español (EN↔ES) en Buenos Aires. Matriculada en el CTPCBA. Documentos legales, societarios, académicos y personales. | Professional sworn EN↔ES translations.',
   keywords: 'sworn translator, traductora pública, translation services, servicios de traducción, English Spanish, inglés español, CTPCBA, Buenos Aires, Argentina, legal translation, traducción legal',
   authors: [{ name: 'María E. Lo Bianco' }],
   openGraph: {
-    title: 'María E. Lo Bianco | Sworn Translator',
-    description: 'Professional sworn translation services English-Spanish. Certified by CTPCBA.',
+    title: 'Traductora Pública de Inglés en Buenos Aires | CTPCBA',
+    description: 'Traducción pública EN↔ES. Matriculada en el CTPCBA.',
     locale: 'es_AR',
     alternateLocale: 'en_US',
     type: 'website',

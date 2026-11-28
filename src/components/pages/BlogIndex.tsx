@@ -8,6 +8,50 @@ export default function BlogIndexContent() {
   const { language } = useLanguage();
   const posts = [
     {
+      href: '/apostilla-traduccion-publica-legalizacion-orden',
+      title:
+        language === 'en'
+          ? 'Apostille, sworn translation and CTPCBA legalization: correct order'
+          : 'Apostilla, traducción pública y legalización CTPCBA: orden correcto',
+      desc:
+        language === 'en'
+          ? 'Official order per Notaries Association and MFA (TAD). E‑apostille of CTPCBA‑legalized translations.'
+          : 'Orden según Escribanos CABA y Cancillería (TAD). E‑apostilla de traducciones legalizadas por el CTPCBA.',
+    },
+    {
+      href: '/traduccion-documentos-extranjeros-argentina',
+      title:
+        language === 'en'
+          ? 'Foreign documents → Spanish in Argentina: apostille, sworn EN→ES, CTPCBA'
+          : 'Documentos extranjeros → español en Argentina: apostilla, traducción EN→ES, CTPCBA',
+      desc:
+        language === 'en'
+          ? 'Order for births/marriages, universities, courts and filings in Argentina.'
+          : 'Orden para partidas, universidades, juzgados y trámites en la Argentina.',
+    },
+    {
+      href: '/traduccion-publica-vs-certificada',
+      title:
+        language === 'en'
+          ? 'Argentine sworn vs certified translations: USCIS, consulates, universities'
+          : 'Traducción pública argentina vs “certificada”: USCIS, consulados, universidades',
+      desc:
+        language === 'en'
+          ? 'What USCIS requires under 8 CFR 103.2(b)(3). When CTPCBA legalization is needed.'
+          : 'Qué pide USCIS (8 CFR 103.2(b)(3)). Cuándo hace falta legalización del CTPCBA.',
+    },
+    {
+      href: '/traduccion-titulo-analitico-estudiar-exterior',
+      title:
+        language === 'en'
+          ? 'Degree + transcript to study abroad: apostille → sworn EN↔ES → CTPCBA'
+          : 'Título + analítico para estudiar afuera: apostilla → traducción EN↔ES → CTPCBA',
+      desc:
+        language === 'en'
+          ? 'Full chain and official cut‑off dates for prior legalizations.'
+          : 'Cadena completa y fechas de corte oficiales para legalizaciones previas.',
+    },
+    {
       href: '/traduccion-partida-nacimiento-matrimonio',
       title:
         language === 'en'
