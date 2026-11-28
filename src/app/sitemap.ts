@@ -7,6 +7,24 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${base}/`, lastModified: lastmod, changeFrequency: 'weekly', priority: 1 },
     { url: `${base}/blog/`, lastModified: lastmod, changeFrequency: 'weekly', priority: 0.7 },
     {
+      url: `${base}/apostilla-traduccion-publica-legalizacion-orden/`,
+      lastModified: lastmod,
+      changeFrequency: 'monthly',
+      priority: 0.8,
+    },
+    {
+      url: `${base}/traduccion-documentos-extranjeros-argentina/`,
+      lastModified: lastmod,
+      changeFrequency: 'monthly',
+      priority: 0.8,
+    },
+    {
+      url: `${base}/traduccion-publica-vs-certificada/`,
+      lastModified: lastmod,
+      changeFrequency: 'monthly',
+      priority: 0.8,
+    },
+    {
       url: `${base}/traduccion-partida-nacimiento-matrimonio/`,
       lastModified: lastmod,
       changeFrequency: 'monthly',
@@ -110,6 +128,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${base}/traduccion-informes-medicos-historia-clinica/`,
+      lastModified: lastmod,
+      changeFrequency: 'monthly',
+      priority: 0.8,
+    },
+    {
+      url: `${base}/traduccion-titulo-analitico-estudiar-exterior/`,
       lastModified: lastmod,
       changeFrequency: 'monthly',
       priority: 0.8,

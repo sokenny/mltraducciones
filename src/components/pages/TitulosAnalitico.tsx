@@ -16,7 +16,7 @@ const ES = {
     'Apostilla del ORIGINAL (Cancillería por TAD o Colegio de Escribanos, según el caso).',
     'Traducción pública al idioma requerido (EN↔ES).',
     'Legalización del CTPCBA de la firma y el sello de la traductora.',
-    'Opcional del cliente: “segunda apostilla” vía TAD sobre la firma del Colegio.',
+    'Opcional del cliente: apostilla de la traducción si el destino lo exige (según Cancillería, cuando la legalización del CTPCBA es digital, la apostilla se emite solo en formato electrónico con firma digital y en un único PDF).',
   ],
   scenario2Title: '2) Título extranjero que se presenta en la Argentina',
   scenario2Steps: [
@@ -25,7 +25,7 @@ const ES = {
     'Legalización del CTPCBA de la firma y el sello de la traductora.',
   ],
   noteApostille:
-    'La apostilla siempre la emite la autoridad competente. No se comercializan apostillas; se realiza la traducción y puede gestionarse la legalización de la firma ante el CTPCBA.',
+    'La apostilla siempre la emite la autoridad competente. No se comercializan apostillas; se realiza la traducción y puede gestionarse la legalización de la firma ante el CTPCBA. Para traducciones legalizadas digitalmente por el CTPCBA/CPBA, la apostilla se emite solo en formato electrónico y en un único PDF (ver Cancillería).',
   pricingTitle: 'Cotización y plazos',
   pricingBody:
     'La cotización suele ser por foja. Los certificados analíticos y programas son extensos: esto impacta en el número de fojas. Envíe escaneos o PDFs legibles para presupuestar con precisión. La cotización es sin cargo y los honorarios siguen los aranceles mínimos sugeridos por el CTPCBA.',
@@ -53,7 +53,7 @@ const EN = {
     'Apostille of the ORIGINAL (via Ministry of Foreign Affairs TAD platform or Notaries Association, as applicable).',
     'Sworn translation into the required language (EN↔ES).',
     'CTPCBA legalization of the translator’s signature and seal.',
-    'Optional by client: a “second apostille” via TAD on the Association’s signature.',
+    'Optional by client: apostille of the translation if the recipient requires it (when CTPCBA/CPBA issues a digital legalization, the MFA apostille is only in electronic form, single PDF).',
   ],
   scenario2Title: '2) Foreign degree to be used in Argentina',
   scenario2Steps: [
@@ -62,7 +62,7 @@ const EN = {
     'CTPCBA legalization of the translator’s signature and seal.',
   ],
   noteApostille:
-    'Apostilles are always issued by the competent authority. I do not sell apostille services; I provide translations and can manage CTPCBA legalization of my signature.',
+    'Apostilles are always issued by the competent authority. I do not sell apostille services; I provide translations and can manage CTPCBA legalization of my signature. For CTPCBA/CPBA digitally legalized translations, the MFA apostille is issued only in electronic form as a single PDF (see MFA guidance).',
   pricingTitle: 'Quotes and timelines',
   pricingBody:
     'Quotes are typically per page. Transcripts and syllabi are long documents, which affects page count. Please send clear scans or PDFs for an accurate estimate. Quotes are free and professional fees follow CTPCBA minimum tariffs.',
