@@ -205,6 +205,39 @@ export default function BlogIndexContent() {
           ? 'For treatment abroad, insurance/reimbursements, visas, studies and procedures.'
           : 'Para tratamientos en el exterior, seguros/reintegros, visas, estudios y trámites.',
     },
+    {
+      href: '/traduccion-documentos-work-and-holiday-australia',
+      title:
+        language === 'en'
+          ? 'Sworn translations for Australia Work and Holiday (subclass 462) — EN↔ES'
+          : 'Traducción pública para Work and Holiday Australia (subclass 462) — EN↔ES',
+      desc:
+        language === 'en'
+          ? 'What to translate to English, NAATI in Australia vs sworn public translators in Argentina.'
+          : 'Qué traducir al inglés, NAATI en Australia vs traductor/a público/a en Argentina.',
+    },
+    {
+      href: '/traduccion-documentos-canada-ircc',
+      title:
+        language === 'en'
+          ? 'English translations for Canada (IRCC): study, work, immigration'
+          : 'Traducción al inglés para trámites IRCC (estudio, trabajo, inmigración)',
+      desc:
+        language === 'en'
+          ? 'IRCC rule: translation + certified copy; affidavit if not a Canadian-certified translator.'
+          : 'Regla IRCC: traducción + copia certificada; affidavit si no es traductor/a certificado/a en Canadá.',
+    },
+    {
+      href: '/traduccion-programas-materias-plan-estudios',
+      title:
+        language === 'en'
+          ? 'Sworn translation of course syllabi and curriculum plans (ES→EN)'
+          : 'Traducción pública de programas de materias y plan de estudios (ES→EN)',
+      desc:
+        language === 'en'
+          ? 'Long documents: quotes by page; translate only what the institution requires.'
+          : 'Documentos extensos: cotización por foja; traducir solo lo que pide la institución.',
+    },
   ];
 
   return (
