@@ -205,6 +205,39 @@ export default function BlogIndexContent() {
           ? 'For treatment abroad, insurance/reimbursements, visas, studies and procedures.'
           : 'Para tratamientos en el exterior, seguros/reintegros, visas, estudios y trámites.',
     },
+    {
+      href: '/traduccion-documentos-estados-unidos-uscis',
+      title:
+        language === 'en'
+          ? 'Sworn English translation for U.S. filings (USCIS / visas / green card)'
+          : 'Traducción pública al inglés para trámites en EE.UU. (USCIS / visas / green card)',
+      desc:
+        language === 'en'
+          ? 'Argentine documents for USCIS: certified translation vs CTPCBA; apostille by the client.'
+          : 'Documentos argentinos para USCIS: certified translation vs CTPCBA; apostilla a cargo del cliente.',
+    },
+    {
+      href: '/traduccion-documentos-reino-unido-ukvi',
+      title:
+        language === 'en'
+          ? 'Sworn English translation for UK visas and filings (UKVI)'
+          : 'Traducción pública al inglés para visas y trámites en Reino Unido (UKVI)',
+      desc:
+        language === 'en'
+          ? 'Study, work and family visas. Confirm Home Office/UKVI guidance for your route.'
+          : 'Visas de estudio, trabajo y familia. Confirmá la guía de UKVI/Home Office de tu ruta.',
+    },
+    {
+      href: '/traduccion-sentencias-documentos-judiciales',
+      title:
+        language === 'en'
+          ? 'Sworn translation of judgments and court documents — EN↔ES'
+          : 'Traducción pública de sentencias y documentos judiciales — EN↔ES',
+      desc:
+        language === 'en'
+          ? 'Judgments, rulings, letters rogatory, court orders and case files for use abroad or in Argentina.'
+          : 'Sentencias, resoluciones, exhortos, oficios y expedientes para uso en el exterior o en Argentina.',
+    },
   ];
 
   return (
